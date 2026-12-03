@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211311">
+  <meta name="description" content="A little sunflower sunshine, encouraging Bible verses, and a get-well message for LAAD.">
+  <title>Get well soon, LAAD ☀</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="sunshine.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="greeting">
+      <figure class="art">
+        <img src="sunflower.webp"
+          srcset="sunflower-900.webp 900w, sunflower.webp 1672w"
+          sizes="(max-width: 47rem) max(100vw, 25rem), max(56vw, min(89rem, 160vh))"
+          width="1672" height="941" fetchpriority="high" decoding="async"
+          alt="A golden sunflower with a microchip at its center, glowing against the sunset">
+      </figure>
+
+      <div class="message">
+        <p class="dedication"><span aria-hidden="true">☀</span> A little sunshine for you</p>
+        <h1 id="greeting">Get well soon,<br><em>LAAD.</em></h1>
+        <p class="letter">I hope you feel a little better every day. For now, get cozy, let the world wait, and take all the time you need. I’m thinking of you and sending the biggest hug.</p>
+        <div class="surprise" hidden>
+          <button type="button" class="sun-button" aria-expanded="false" aria-controls="extra-note">
+            <span aria-hidden="true">✦</span> A little extra sunshine
+          </button>
+          <p class="extra-note" id="extra-note" hidden>All nonessential processes have been paused. The only things running are cozy naps and me cheering you on. 🌻</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="encouragement" aria-labelledby="verses-heading">
+      <div class="encouragement-header">
+        <span class="chip" aria-hidden="true"></span>
+        <h2 id="verses-heading">Verses for healing</h2>
+      </div>
+      <div class="verse-card">
+        <ul class="verses" id="verses" aria-live="polite" aria-atomic="true">
+          <li>
+            <h3>Jeremiah 30:17</h3>
+            <blockquote><p>“But I will restore you to health and heal your wounds,” declares the Lord. 🙏✨</p></blockquote>
+          </li>
+          <li hidden>
+            <h3>Isaiah 41:10</h3>
+            <blockquote><p>“Fear not, for I am with you; I will strengthen you and help you.” 💛</p></blockquote>
+          </li>
+          <li hidden>
+            <h3>Psalm 41:3</h3>
+            <blockquote><p>“The Lord sustains them on their sickbed and restores them from their bed of illness.” 🌿</p></blockquote>
+          </li>
+          <li hidden>
+            <h3>Exodus 15:26</h3>
+            <blockquote><p>“For I am the Lord, who heals you.” ✨</p></blockquote>
+          </li>
+          <li hidden>
+            <h3>3 John 1:2</h3>
+            <blockquote><p>“Beloved, I pray that you may enjoy good health and that all may go well with you.” ❤️</p></blockquote>
+          </li>
+        </ul>
+        <button type="button" class="shuffle-button" aria-controls="verses" hidden>
+          <span><span aria-hidden="true">⤨</span> Shuffle verse</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="recovery" aria-labelledby="recovery-heading">
+      <h2 id="recovery-heading">A note for you <span aria-hidden="true">💌</span></h2>
+      <p>Hey 🌻,</p>
+      <p>Just wanted to let you know that you're in my thoughts and prayers. 🙏❤️</p>
+      <p>May the Lord strengthen you, restore your health, and surround you with His peace and comfort during this time. 🌿✨ Take things one day at a time, and remember that brighter days are ahead.</p>
+      <p>May the Lord keep you,<br>
+        May the Lord watch you,👀<br>
+        May He shine His face upon you,<br>
+        May He cover you with the blood of his son, Jesus Christ.💕💕😘😘<br>
+        Wishing you a speedy recovery, renewed strength, and God's abundant grace. 💛🌸</p>
+      <p><strong>Get well soon. We're all rooting for you! 💪😊</strong></p>
+    </section>
+
+    <footer>
+      <span aria-hidden="true">✦</span>
+      <p>For the one who makes ordinary days <em>golden.</em></p>
+      <span aria-hidden="true">✦</span>
+    </footer>
+  </main>
+</body>
+</html>
